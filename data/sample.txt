@@ -1,0 +1,4 @@
+Retrieval Augmented Generation (RAG) is a method that combines document retrieval and language generation.
+The system first retrieves relevant information from a knowledge base.
+Then it provides that context to a language model to generate a grounded answer.
+RAG improves factual accuracy and reduces hallucination.
